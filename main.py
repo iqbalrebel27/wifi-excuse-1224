@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""You're Breaking Up, For Real: one-line router excuse, <=160 chars.
+"""Ask the Mesh: one-line router excuse, <=160 chars.
 
-At 3:12 the owner fake-froze and told Marcus "you're breaking up".
-The router does not lie for anyone, so it dropped the call for real.
+At 9:41 the owner priced mesh wifi in front of the router. At 9:42
+the router dropped Dana's call. Ask the mesh.
+
+Round-2 revision: the round-1 line explained its own joke and ended
+on the weak words "for real". This one swaps the mechanism to a
+betrayal grievance, keeps the router's flat voice, and ends on the
+sticky word "mesh" -- the replacement can carry the next call.
 """
 
 import os
 
 TEXT = (
-    "sorry, your router here. at 3:12 you fake-froze and told marcus "
-    "'you're breaking up.' i don't lie, so i dropped the call for real"
+    "sorry, router here. at 9:41 you priced mesh wifi in front of me, "
+    "so at 9:42 i dropped dana's call. ask the mesh"
 )
 
 
