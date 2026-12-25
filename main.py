@@ -1,20 +1,22 @@
 #!/usr/bin/env python3
-"""Ask the Mesh: one-line router excuse, <=160 chars.
+"""Cards on Thursdays: one-line router excuse, <=160 chars.
 
-At 9:41 the owner priced mesh wifi in front of the router. At 9:42
-the router dropped Dana's call. Ask the mesh.
+The router keeps every dropped call in the attic. Yours fits right
+in. They play cards on Thursdays.
 
-Round-2 revision: the round-1 line explained its own joke and ended
-on the weak words "for real". This one swaps the mechanism to a
-betrayal grievance, keeps the router's flat voice, and ends on the
-sticky word "mesh" -- the replacement can carry the next call.
+Round-3 revision: rounds 1 and 2 both ran the same formula --
+greeting, owner offends router, emotional retaliation, tag, exact
+timestamp, named person -- and ranked 83/1667 and 124/1827. This
+one bans that formula entirely: no greeting, no timestamp, no
+name, no feelings. Just a flat confession and a small society of
+dropped calls that is still meeting every Thursday.
 """
 
 import os
 
 TEXT = (
-    "sorry, router here. at 9:41 you priced mesh wifi in front of me, "
-    "so at 9:42 i dropped dana's call. ask the mesh"
+    "i keep the dropped calls in the attic. yours fits right in. "
+    "cards on thursdays"
 )
 
 
